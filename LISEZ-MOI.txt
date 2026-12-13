@@ -1,0 +1,32 @@
+# SHOUMAC LIFE 2027 — pack complet pour GitHub Pages
+
+## Fichiers à la racine du dépôt
+- `index.html` — application web.
+- `manifest.webmanifest` — installation sur l'écran d'accueil.
+- `sw.js` — cache hors ligne et réception des notifications push.
+- `icon-192.png` et `icon-512.png` — icônes.
+- `.nojekyll` — désactive le traitement Jekyll pour les fichiers statiques.
+
+## Publication sur GitHub Pages
+1. Télécharge ce ZIP et extrais-le sur ton PC.
+2. Ouvre ton dépôt GitHub `shoumac-life-2027`.
+3. Clique sur **Add file** puis **Upload files**.
+4. Ouvre le dossier extrait sur ton PC et sélectionne TOUS les fichiers qu'il contient, y compris `.nojekyll`.
+5. Dépose-les dans la page GitHub, à la racine du dépôt (ne crée pas un sous-dossier).
+6. Clique sur **Commit changes**.
+7. Dans le dépôt, ouvre **Settings → Pages**.
+8. Dans **Build and deployment**, choisis **Deploy from a branch**.
+9. Choisis la branche **main**, le dossier **/(root)**, puis **Save**.
+10. Attends la publication, puis ouvre l'adresse affichée par GitHub Pages.
+
+## Installation sur iPhone
+1. Ouvre l'adresse GitHub Pages dans Safari sur l'iPhone.
+2. Appuie sur **Partager → Sur l'écran d'accueil → Ajouter**.
+3. Lance SHOUMAC LIFE depuis son icône.
+4. Appuie sur **Activer les notifications** et accepte la demande si elle est proposée.
+
+## À propos des notifications
+Cette version prépare l'application à recevoir des notifications push et inclut le service worker. Pour envoyer automatiquement des notifications à 7h30 et 20h30, il faut encore configurer un serveur d'envoi Web Push (clés VAPID, stockage de l'abonnement iPhone et tâche planifiée). GitHub Pages héberge les fichiers statiques mais n'envoie pas lui-même les notifications. Les rappels ChatGPT déjà programmés restent indépendants.
+
+## Données et synchronisation
+Les missions cochées, XP, objectifs, notes et suivi d'épargne sont enregistrés localement dans le navigateur/appareil. Ils ne se synchronisent pas automatiquement entre iPhone et PC. Pense à conserver une copie des données importantes.
